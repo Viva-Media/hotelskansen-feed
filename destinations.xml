@@ -53,7 +53,7 @@
     <item>
       <destination_id>golfpaket</destination_id>
       <name>Golfpaket</name>
-      <description>Upplev det ultimata golfpaketet på Öland med Hotel Skansen: Spela på Saxnäs GK. Inkluderar greenfee, övernattning, mousserande vin och gourmetmiddagar.</description>
+      <description>Boka golfpaket på Öland med greenfee på Saxnäs GK, övernattning, trerättersmiddag och frukost på Hotel Skansen i Färjestaden.</description>
       <url>https://www.hotelskansen.com/paket/golfpaket/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -99,7 +99,7 @@
     <item>
       <destination_id>julbordspaket</destination_id>
       <name>Julbordspaket</name>
-      <description>Ladda upp med julkänsla hos oss! Checka in hos oss på Hotel Skansen och njut av tillvaron med julstämning, glögg och god mat. Precis som vanligt i juletid så dukas vårt fantastiska julbord upp i bistron – ett populärt inslag på Öland, nära Kalmar. Kombinera jultraditionen med att upptäcka några av Ölands pärlor eller koppla [&amp;hellip;]</description>
+      <description>Boka julbord med övernattning på Öland. I vårt julbordspaket ingår glögg, julbord, en hotellnatt och frukost. Se årets sittningar på Hotel Skansen.</description>
       <url>https://www.hotelskansen.com/paket/julbordspaket/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -168,7 +168,7 @@
     <item>
       <destination_id>mandagsspa-for-seniorer</destination_id>
       <name>Seniorspa</name>
-      <description>Måndagsspa för seniorer: Tillgång till relax, inklusive handduk och lunch, för 280 kr/person. Njut av en avkopplande dag mellan 09.00-15.00.</description>
+      <description>Njut av seniorspa på Öland måndag och tisdag. Relax kl. 12–16, lunch och lån av badrock, handduk och tofflor. För dig som fyllt 65 år.</description>
       <url>https://www.hotelskansen.com/paket/mandagsspa-for-seniorer/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -283,7 +283,7 @@
     <item>
       <destination_id>nyar</destination_id>
       <name>Nyår</name>
-      <description>Fira nyår på Öland med hotell, festmiddag och en kväll att minnas. Checka in, koppla av och skåla in det nya året tillsammans på Hotel Skansen.</description>
+      <description>Fira nyår på Öland med övernattning, fyrarättersmiddag, dryckespaket och dans till orkester. Skåla in 2027 tillsammans på Hotel Skansen.</description>
       <url>https://www.hotelskansen.com/paket/nyar/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -352,7 +352,7 @@
     <item>
       <destination_id>skona-sondag</destination_id>
       <name>Sköna söndag</name>
-      <description>Njut av en skön söndag på Hotel Skansen. Inkluderar tillgång till relax, sen utcheckning, välkomstdrink, 2-rätters middag, och frukost.</description>
+      <description>Boka Sköna söndag på Hotel Skansen med övernattning, tvårättersmiddag, välkomstdrink och frukost. Sov ut med sen utcheckning till kl. 13.00.</description>
       <url>https://www.hotelskansen.com/paket/skona-sondag/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -490,7 +490,7 @@
     <item>
       <destination_id>tingshuspaket</destination_id>
       <name>Tingshuspaket</name>
-      <description>Tingshuspaketet– weekend hela veckan. Lämna vardagsstressen hemma och låta oss ta hand om er. Njut av en eftermiddag i vår relaxavdelning och avsluta kvällen med ett glas mousserande vin och en trerätters middag i vår restaurang. Vakna utvilad efter en ta god natts sömn startar ni dagen med vår populära frukostbuffé! Dag 1 Tillgång till [&amp;hellip;]</description>
+      <description>Koppla av på Öland med Tingshuspaketet: en hotellnatt, relax, trerättersmiddag, mousserande vin och frukost på Hotel Skansen i Färjestaden.</description>
       <url>https://www.hotelskansen.com/paket/tingshuspaket/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -513,7 +513,7 @@
     <item>
       <destination_id>vinprovningspaket</destination_id>
       <name>Vinprovningspaket</name>
-      <description>En vistelse där du får upptäcka nya viner hos oss på Öland. Välkommen till Hotel Skansen och ett fulländat dygn i vinets tecken! Vår kunniga provningsledare tar med er på en smakupplevelse utöver det vanliga – både för nybörjare och vinfantaster. Kvällen avslutas med en härlig middag i någon av våra matsalar. Efter en god [&amp;hellip;]</description>
+      <description>Boka vinprovning med övernattning på Öland. I paketet ingår provning, trerättersmiddag och frukost. Se aktuella datum på Hotel Skansen.</description>
       <url>https://www.hotelskansen.com/paket/vinprovningspaket/</url>
       <type>Hotel</type>
       <types>Hotel</types>
@@ -536,7 +536,7 @@
     <item>
       <destination_id>whiskypaket</destination_id>
       <name>Whiskypaket</name>
-      <description>Upptäck whiskyns värld med Hotel Skansen. Whiskyprovning i en av världens största whiskykällare, övernattning, gourmetmiddag och frukostbuffé.</description>
+      <description>Boka whiskyprovning med övernattning på Öland. Whiskypaketet innehåller provning, trerättersmiddag och frukost. Se aktuella provningsdatum.</description>
       <url>https://www.hotelskansen.com/paket/whiskypaket/</url>
       <type>Hotel</type>
       <types>Hotel</types>
