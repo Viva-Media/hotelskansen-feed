@@ -28,6 +28,75 @@
       <currency>SEK</currency>
     </item>
     <item>
+      <destination_id>alla-hjartans-dag-paket</destination_id>
+      <name>AllaHjärtansDag-paket</name>
+      <description>Överraska din älskade med en vistelse för att ta hand om varandra! Paketet är bokningsbart den 8-21 februari 2027. När ni bokar Alla hjärtans dag paketet erhåller ni en rabattkupong för att kunna fira kärleken tillsammans igen i oktober/november.* Dag 1 Choklad på rummet vid incheckning Tillgång till relaxavdelningen Lån av badrock &amp; tofflor 25-minters [&amp;hellip;]</description>
+      <url>https://www.hotelskansen.com/paket/alla-hjartans-dag-paket/</url>
+      <type>Hotel</type>
+      <types>Hotel</types>
+      <image>
+        <url>https://viva-media.github.io/hotelskansen-feed/images/alla-hjartans-dag-paket.jpg</url>
+      </image>
+      <address format="simple">
+        <component name="addr1">Tingshusgatan 1</component>
+        <component name="city">Färjestaden</component>
+        <component name="region">Kalmar län</component>
+        <component name="country">SE</component>
+        <component name="postal_code">386 30</component>
+      </address>
+      <neighborhood>Öland</neighborhood>
+      <latitude>56.64897</latitude>
+      <longitude>16.46713</longitude>
+      <price>2185 SEK</price>
+      <currency>SEK</currency>
+    </item>
+    <item>
+      <destination_id>alla-hjartans-dag</destination_id>
+      <name>Alla hjärtans kväll</name>
+      <description>Överraska din älskade med en mysig kväll hos oss! Vad passar bättre än att skämma bort sin käresta med behandling, avkoppling i vår relaxavdelning och en 2-rätters middag på alla hjärtans dag? Starta kvällen med en behandling och bad i vår relaxavdelning innan ni fortsätter med en romantisk middag i vår restaurang. Paketet är bokningsbart [&amp;hellip;]</description>
+      <url>https://www.hotelskansen.com/paket/alla-hjartans-dag/</url>
+      <type>Hotel</type>
+      <types>Hotel</types>
+      <image>
+        <url>https://viva-media.github.io/hotelskansen-feed/images/alla-hjartans-dag.jpg</url>
+      </image>
+      <address format="simple">
+        <component name="addr1">Tingshusgatan 1</component>
+        <component name="city">Färjestaden</component>
+        <component name="region">Kalmar län</component>
+        <component name="country">SE</component>
+        <component name="postal_code">386 30</component>
+      </address>
+      <neighborhood>Öland</neighborhood>
+      <latitude>56.64897</latitude>
+      <longitude>16.46713</longitude>
+      <price>1089 SEK</price>
+      <currency>SEK</currency>
+    </item>
+    <item>
+      <destination_id>alla-hjartans-middag-med-relax</destination_id>
+      <name>Alla hjärtans dagspa</name>
+      <description>Hoppa över blommorna på alla hjärtans dag och mys tillsammans hos oss istället! Ett dagspapaket med en förmiddag i vår relaxavdelning som avsluta med lunch. Fira kärleken i våra mysiga morgonrockar, sjunk ned i den varma utomhuspoolen och värm er i vår härliga bastu. Njut av en härlig behandling innan ni avslutar ert besök hos [&amp;hellip;]</description>
+      <url>https://www.hotelskansen.com/paket/alla-hjartans-middag-med-relax/</url>
+      <type>Hotel</type>
+      <types>Hotel</types>
+      <image>
+        <url>https://viva-media.github.io/hotelskansen-feed/images/alla-hjartans-middag-med-relax.jpg</url>
+      </image>
+      <address format="simple">
+        <component name="addr1">Tingshusgatan 1</component>
+        <component name="city">Färjestaden</component>
+        <component name="region">Kalmar län</component>
+        <component name="country">SE</component>
+        <component name="postal_code">386 30</component>
+      </address>
+      <neighborhood>Öland</neighborhood>
+      <latitude>56.64897</latitude>
+      <longitude>16.46713</longitude>
+      <price>830 SEK</price>
+      <currency>SEK</currency>
+    </item>
+    <item>
       <destination_id>arets-julklapp</destination_id>
       <name>Årets Julklapp</name>
       <description>En julklapp från oss till er! Boka er spaupplevelse för endast 3198:- för 2 personer i dubbelrum med ankomst mellan den ankomst 1 januari – 30 april 2027. Unna dig och din partner en romantisk weekend på Öland med vår exklusiva julklapp – spapaket för två! Njut av en mysig vistelse på vårt hotell, där [&amp;hellip;]</description>
